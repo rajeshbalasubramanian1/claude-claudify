@@ -1,0 +1,22 @@
+[project]
+name = "claude-claudify"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rajeshbalasubramanian1", email = "rajesh_balasubramanian1@epam.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "flask==3.1.3",
+    "pytest==8.3.5",
+    "pytest-flask==1.3.0",
+    "werkzeug==3.1.6",
+]
+
+[project.scripts]
+claude-claudify = "claude_claudify:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
